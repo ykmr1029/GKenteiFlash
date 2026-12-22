@@ -1,0 +1,48 @@
+Adagrad;Adam;A-D変換;AI;AI RISK MANAGEMENT FRAMEWORK;AI・データの利用に関する契約ガイドライン;AIC;AIガバナンス;AI原則実践のためのガバナンス・ガイドライン;AI効果;AI著作物;AIブーム;AIプロジェクト;AI法案等;AIポリシー;AI利活用ガイドライン;AIリスク・アセスメント
+AlexNet;Alpha Zero;AlphaGo;AlphaGo Zero;AlphaStar;AMSBound;ARモデル;Atrous Convolution;Attention;AUC;Bag-of-n-grams;Bag-of-Words;BERT;BIC;Bidirectional RNN
+BiRNN;Blueprint for an AI Bill of Rights;BoW;BPR;BPTT;CAM;CBOW;CEC;ChatGPT;CLIP;CNN;Contrastive Loss;Convolutional Pose Machines;CPU;CRISP-DM
+CRISP-ML;CTC;Cycle GAN;Cycプロジェクト;DALL-E;DCGAN;Deep Convolutional GAN;DeepLab;DENDRAL;DenseNet;Depthwise Convolution;Depthwise Separable Convolution;Diffusion Model;Dilated Convolution;DQN
+EfficientNet;Elastic Net;ELIZA;ELMo;Encoder-Decoder Attention;ENIAC;Ethics guidelines for trustworthy AI;Executive Order on Safe, Secure, and Trustworthy Artificial Intelligence;Fast R-CNN;Faster R-CNN;fastText
+FCN;Fewshot学習;FFT;FixMatch;Flamingo;FPN;F値;GAN;GDPR;General Language Understanding Evaluation;Global Average Pooling;GLUE;GoogLeNet;GPAI
+GPGPU;GPT;GPU;Grad-CAM;GRU;Guided Grad-CAM;hard target;ILSVRC;Image Captioning;Inceptionモジュール;infoVAE;「is-a」の関係
+ISO;JSダイバージェンス;KLダイバージェンス;k-means法;k-分割交差検証;L0正則化;L1正則化;L2正則化;LDA
+LeNet;LIME;LLM;LOD;LSTM;LSTMブロック;MAE;MAML;Mask R-CNN;Masked Language Model;MDS;MFCC;Mini-Max法;MLM;MLOps
+MnasNet;MobileNet;MSE;Multi-Head Attention;MYCIN;NAS;NASNet;NDA;NeRF;Neural Architecture Search;Next Sentence Prediction;n-gram;NSP;NVIDIA社
+OpenAI;OpenAI Five;OpenPose;Parametric ReLU;「part-of」の関係;Parts Affinity Fields;PCA;PCM;Permutation Importance;Pix2Pix;PoC;Pointwise Convolution
+Pretrained Models;PSPNet;Pyramid Pooling Module;Python;Question-Answering;Q学習;Q値;Rainbow;Randomized ReLU;R-CNN;Recommendation of the Council on Artificial Intelligence
+Recurrent Neural Network;REINFORCE;ReLU関数;ResNet;RLHF;RMSE;RMSprop;RNN;RNNエンコーダ-デコーダ;ROC曲線;SARSA;Self-Attention;SENet;sequence-to-sequence
+SHAP;Siamese Network;sim2real;soft target;Source-Target Attention;SQuAD;Squeeze-and-Excitation Networks;SSD;STRIPS;SuperVision;SVD;SVM;tanh関数;TF-IDF;TPU
+Triplet Loss;Triplet Network;t-SNE;UCB方策;U-Net;Unified-IO;VAE;VARモデル;VQ-VAE
+WaveNet;WideResNet;word2vec;XGBoost;YOLO;Zero-shot学習
+赤池情報量基準;アカウンタビリティ;アセスメント;アテンション;アノテーション;アルファベータ法;アルファ碁;アレックスネット;アンサンブル学習;安全管理義務;安全性;鞍点;イェンゼン・シャノン情報量;閾値;位置エンコーディング
+一致性正則化;イテレーション;遺伝的アルゴリズム;意味ネットワーク;イライザ;イライザ効果;インスタンス正規化;インスタンスセグメンテーション;ウィノグラード;ウェブマイニング;ウォード法;請負契約
+営業秘密;エキスパートシステム;枝刈り;エッジ;エニアック;エポック;エルマンネットワーク;エンコーダ;オートエンコーダ;オープンデータセット;おしゃべりボット;オッカムの剃刀;オフライン強化学習;オフラインデータ;おもちゃの問題
+重み;音韻;音声合成;音声認識;オントロジー;オンライン学習;カーネル;カーネル関数;カーネルトリック;回帰結合層;回帰問題;階層なしクラスタリング;過学習;拡散過程;学習率
+確率的勾配降下法;隠れ層;可視層;過剰適合;画像認識;価値関数;活性化関数;活用;カテゴリカルDQN;仮名加工情報;カルバック・ライブラー情報量;感情分析;キー;偽陰性;機械学習
+機械翻訳;記号接地問題;逆拡散過程;強化学習;教師あり学習;教師強制;教師なし学習;教師ネットワーク;協調フィルタリング;局所最適解;局所表現;距離学習;クエリ;クラウド;クラスタ
+グリッドサーチ;グループ正規化;訓練データ;経験再生;継承;継続学習;契約;契約自由の原則;軽量オントロジー;ゲームAI;決定木;言語モデル;言語理解タスク;検証データ;限定提供データ
+交差エントロピー誤差関数;交差検証;更新ゲート;合成関数の微分;高速フーリエ変換;行動価値関数;勾配降下法;勾配消失問題;勾配爆発問題;勾配ブースティング;勾配ベース;公平性;コーパス;コールドスタート問題;国際的な議論のためのAI開発ガイドライン案
+誤差関数;誤差逆伝播法;個人関連情報;個人識別符号;個人情報;個人情報保護法;個人データ;個人データベース等;固有表現分析;コンテンツベースフィルタリング;混同行列;サール;最急降下法;再現率
+最大値プーリング;最短距離法;サブサンプリング;サブサンプリング層;サポートベクターマシン;残差強化学習;32ビット浮動小数点数;ジェネレータ;シグモイド関数;時系列データ;時系列分析;次元圧縮;次元の呪い;自己回帰モデル;自己注意機構
+自己符号化器;事前学習;事前学習モデル;自然言語処理;実施権;実装;質問応答;重回帰分析;周波数スペクトル;重量オントロジー;主成分分析;出力重み衝突;出力ゲート;出力層;準委任;状態価値関数;状態表現学習;情報検索
+情報量基準;蒸留;職務著作;ジョルダンネットワーク;新AI事業者ガイドライン;真陰性;シンギュラリティー;人工知能;人工無脳;深層学習;深層強化学習;深層距離学習;深層生成モデル;身体性;シンボルグラウンディング問題;真陽性;信用割当問題;信頼できるAI
+推移律;スキップグラム;スキップ結合;ストライド;スパムフィルター;スペクトル包絡;正解率;成果完成型;正規化処理;正規化層;生成AI;生成モデル
+生成問題;正則化;生徒ネットワーク;正例;世界モデル;積層オートエンコーダ;責任あるAI;セキュリティ;セグメンテーションタスク;説明可能AI;セマンティックWeb;セマンティックセグメンテーション;ゼロショット学習;先願主義;線形回帰;全結合層;センサ;潜在空間
+潜在的ディリクレ配分法;専用実施権;早期終了;属性;ソフト・ロー;ソフトマックス関数;損失関数;ターゲットネットワーク;ダートマス会議;大域最適解;大規模言語モデル;第五世代コンピュータ
+第三者提供規則;ダウンサンプリング;宝くじ仮説;多クラス分類問題;多次元尺度構成法;多層パーセプトロン;畳み込み層;畳み込みニューラルネットワーク;ダブルDQN;単回帰分析;単語埋め込み;探索;探索木;単純パーセプトロン;知識獲得のボトルネック
+知的財産権;チャットボット;中間層;中国語の部屋;チューリング;チューリングテスト;著作権;著作権法;著作者人格権;著作物;追加学習;通常実施権;強いAI
+ディープニューラルネットワーク;ディープフェイク;ディープラーニング;ディスクリミネータ;データ拡張;データ収集段階;データマイニング;データリーク;適合率;テキストデータ;敵対的事例;敵対的生成ネットワーク;デコーダ;デコード;デジタルプラットフォーム;テストデータ;デフォルトボックス;デプロイ
+デモンストレーション;デュエリングネットワーク;転移学習;デンドログラム;トイ・プロブレム;統計的自然言語処理;統計分布;透明性;東ロボくん;特異値分解;独占禁止法;特徴表現学習;特徴量;特徴量設計;匿名加工
+匿名加工情報;特許権;特許法;トピックモデル;ドメイン知識;ドメインランダマイゼーション;トライグラム;トランスフォーマー;ドロップアウト;内発的報酬;内部監査;2クラス分類問題
+二重降下現象;二乗平均平方根誤差;ニューラル機械翻訳;ニューラルネットワーク;入力重み衝突;入力ゲート;入力層;ニューロン;人間中心のAI社会原則;ネオコグニトロン;ノイジーネットワーク;ノーフリーランチ定理
+ノルム;パーセプトロン;ハード・ロー;バーニーおじさんのルール;バイアス;バイグラム;ハイパーパラメータ;ハイパーパラメータチューニング;破滅的忘却;バギング;8ビット整数;バックプロパゲーション;バッチ学習;バッチ勾配降下法;バッチサイズ
+バッチ正規化;パディング処理;ハノイの塔;パノプティックセグメンテーション;幅優先探索木;パラメータ;バリデーションデータ;バリュー;パルス符号変調;ハルナッド;半教師あり学習;バンディットアルゴリズム;半導体;ビッグデータ;微分値
+秘密保持契約;ヒューリスティックな知識;評判分析;広島AIプロセス;品詞タグ付け;ファインチューニング;フィルタ;ブースティング;ブートストラップサンプリング;プーリング層;フォルマント;フォルマント周波数;深さ優先探索木;不正競争防止法;物体検出タスク
+物体認識タスク;プライバシー;プライバシー・バイ・デザイン;プラトー;プランニング;ブルートフォース;負例;フレーム問題;プレテキストタスク;分散表現;文書要約;分布仮説;分類問題;平均絶対値誤差;平均値プーリング
+平均二乗誤差;平均二乗誤差関数;ベイズ最適化;ベイズ情報量基準;ベクトル自己回帰モデル;ヘビーウェイトオントロジー;変分オートエンコーダ;ペンローズ;忘却ゲート;方策;方策勾配法;報酬成形;ホールドアウト検証;保有個人データ
+マージン最大化;マイシン;マグニチュードベース;マルコフ決定過程;マルコフ性;マルチエージェント強化学習;マルチタスク;マルチモーダルタスク;ミニバッチ;ミニバッチ学習;ミニバッチ勾配降下法
+ムーアの法則;メタ学習;メル尺度;メル周波数ケプストラム係数;モーメンタム;目的関数;モデルフリー;モデルベース;モニタリング
+模倣学習;モンテカルロ木探索;モンテカルロ法;有効性;優先度付き経験再生;ユニグラム;要配慮個人情報;予測誤差;弱いAI
+ライセンス;ライトウェイトオントロジー;ライブラリ;ラッソ回帰;ランダムサーチ;ランダムフォレスト;リアリティギャップ;リカレントニューラルネットワーク;履行割合型;リセットゲート;リッジ回帰;量子化;倫理
+レイヤー正規化;レコメンデーション;レコメンデーションエンジン;連鎖律;連続値制御;ローブナーコンテスト;ロジスティック回帰;ロジック・セオリスト;露出バイアス;ロボット;話者識別;ワトソン
+割引率;ワンホットベクトル
